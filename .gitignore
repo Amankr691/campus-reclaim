@@ -1,0 +1,20 @@
+# Maven & Java build outputs
+target/
+*.war
+*.class
+*.jar
+
+# IntelliJ IDEA & Eclipse
+.idea/
+*.iml
+out/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local database credentials (keep a template like db.properties.example instead)
+src/main/resources/db.properties
