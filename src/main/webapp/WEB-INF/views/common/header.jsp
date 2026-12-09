@@ -5,13 +5,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><c:out value="${pageTitle != null ? pageTitle : 'Smart Lost & Found'}"/> - Campus Portal</title>
+    <title><c:out value="${pageTitle != null ? pageTitle : 'Smart Lost & Found'}"/> - CampusReclaim Portal</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
 <header class="navbar">
     <div class="nav-inner">
-        <a class="brand" href="${pageContext.request.contextPath}/home">Campus Lost &amp; Found</a>
+        <a class="brand" href="${pageContext.request.contextPath}/home">CampusReclaim</a>
         <button type="button" id="navToggle" class="nav-toggle">Menu</button>
         <nav id="navLinks" class="nav-links">
             <c:choose>
