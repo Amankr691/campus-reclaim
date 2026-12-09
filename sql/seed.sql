@@ -33,7 +33,7 @@ UPDATE users
 SET name = 'Aman Kumar'
 WHERE role = 'ADMIN' AND id = 1;
 UPDATE users
-SET email = 'amanraj06072004@gmail.com'
+SET email = 'amankr@gmail.com'
 WHERE role = 'ADMIN' AND id = 1;
 -- ============================================================================
 -- 2. ITEMS (7 LOST + 11 FOUND = 18 items)
