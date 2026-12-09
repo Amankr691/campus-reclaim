@@ -1,4 +1,4 @@
-# Smart Lost and Found System for Campus
+# CampusReclaim [Smart Lost and Found System]
 
 A full-stack Java web application built with **Java 17**, **Jakarta Servlets (Tomcat 10.1)**, **JSP + JSTL 3.0 + EL (zero scriptlets)**, **plain JDBC (`PreparedStatement`)**, **MySQL 8**, **jBCrypt**, and **HTML5/CSS3/vanilla JS** following a strict MVC architecture.
 
