@@ -91,7 +91,7 @@ This runs the 11 JUnit 5 tests and produces `target/smart-lost-found.war`.
 
 | Role | Name | Email | Roll No | Password |
 | :--- | :--- | :--- | :--- | :--- |
-| `ADMIN` | Dr. Rajesh Sharma | `admin@campus.edu` | `ADMIN001` | `Admin@123` |
+| `ADMIN` | Aman Kumar | `amankr@gmail.com` | `ADMIN001` | `Admin@123` |
 | `STUDENT` | Aarav Mehta | `aarav.mehta@campus.edu` | `CS2023001` | `Student@123` |
 | `STUDENT` | Priya Nair | `priya.nair@campus.edu` | `EC2023014` | `Student@123` |
 | `STUDENT` | Rohan Verma | `rohan.verma@campus.edu` | `ME2023027` | `Student@123` |
